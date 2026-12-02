@@ -90,7 +90,7 @@ class Model:
         da_visitare = deque([start])
 
         while da_visitare:
-            nodo = da_visitare.popleft()  
+            nodo = da_visitare.popleft()
             if nodo not in visitati:
                 visitati.append(nodo)
                 for vicino in self.G.neighbors(nodo):
