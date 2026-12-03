@@ -19,8 +19,8 @@ class Model:
         """
         # TODO
         self.G.clear()
-        if self._stazioni is None:
-            self._stazioni = DAO.read_all_stazioni()
+
+        self._stazioni = DAO.read_all_stazioni()
         self._tratte_year = DAO.read_tratte_by_year(year)
 
         id_map = {}
